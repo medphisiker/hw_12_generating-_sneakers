@@ -1,0 +1,3 @@
+[submodule "projects_docker"]
+	path = projects_docker
+	url = git@github.com:medphisiker/CV-SHAD-HW-Docker-image.git
