@@ -65,7 +65,7 @@ python <scrypt_name>.py
 
 ```
 # запускаем tensorboard
-tensorboard --load_fast=false --logdir=/app/experiments --host=0.0.0.0 --port=6006
+tensorboard --load_fast=false --logdir=/app/lightning_logs --host=0.0.0.0 --port=6006
 ```
 
 На хосте откройте: http://localhost:6006
